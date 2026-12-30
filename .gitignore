@@ -1,0 +1,6 @@
+/target
+/setup/files
+/setup/*.exe
+*.zip
+# licence not confirmed, so it is not shared here
+/Fonts/Anurati.otf
